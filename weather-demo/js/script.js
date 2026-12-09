@@ -1,0 +1,1 @@
+document.querySelector("#city").addEventListener("change",e=>{document.querySelector("#city-name").textContent=e.target.value;});
